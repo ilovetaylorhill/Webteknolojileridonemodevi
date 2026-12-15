@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koloni Başvurusu - RimWorld</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">RIMWORLD</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="mekanikler.html">Oyun Mekanikleri</a></li>
+                <li><a href="fraksiyonlar.html">Fraksiyonlar & Canlılar</a></li>
+                <li><a href="galeri.html">Biyomlar & Galeri</a></li>
+                <li><a href="iletisim.html" class="aktif">Koloni Başvurusu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="bolum-baslik">Koloniye Katılım ve İletişim Formu</h1>
+        <p style="margin-bottom: 25px;">Kolonimize yeni bir yerleşimci olarak katılmak veya site hakkında görüş bildirmek için aşağıdaki formu doldurabilirsiniz.</p>
+
+        <div class="form-kapsayici">
+            <form action="#" method="post">
+                <div class="form-grup">
+                    <label for="adsoyad">Adınız ve Soyadınız (Kolonist Adı):</label>
+                    <input type="text" id="adsoyad" name="adsoyad" placeholder="Örn: Ali Arda" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="eposta">E-posta Adresiniz:</label>
+                    <input type="email" id="eposta" name="eposta" placeholder="ornek@ogrenci.edu.tr" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="uzmanlik">En Güçlü Uzmanlık Alanınız:</label>
+                    <select id="uzmanlik" name="uzmanlik">
+                        <option value="insaat">İnşaat ve Madencilik</option>
+                        <option value="tip">Tıp ve Araştırma</option>
+                        <option value="nisancilik">Nişancılık ve Yakın Dövüş</option>
+                        <option value="tarim">Tarım ve Aşçılık</option>
+                        <option value="zanaat">Zanaat ve Üretim</option>
+                    </select>
+                </div>
+
+                <div class="form-grup">
+                    <label for="anlatici">Favori Hikâye Anlatıcınız:</label>
+                    <select id="anlatici" name="anlatici">
+                        <option value="cassandra">Cassandra Classic</option>
+                        <option value="phoebe">Phoebe Chillax</option>
+                        <option value="randy">Randy Random</option>
+                    </select>
+                </div>
+
+                <div class="form-grup">
+                    <label for="mesaj">Koloni Geçmişiniz ve Mesajınız:</label>
+                    <textarea id="mesaj" name="mesaj" rows="4" placeholder="Karakter özelliklerinizi veya site hakkındaki düşüncelerinizi yazın..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Başvuruyu Gönder</button>
+            </form>
+
+            <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid #2d333b;">
+                <h3 style="color: #f59e0b; margin-bottom: 10px;">Doğrudan İletişim — Koloni Lideri</h3>
+                <p style="margin-bottom: 6px;"><strong>Ad Soyad:</strong> Ali Arda Dünya</p>
+                <p style="margin-bottom: 6px;"><strong>E-posta:</strong> <a href="mailto:ardalidunya6223@gmail.com" style="color: #f59e0b; text-decoration: none;">ardalidunya6223@gmail.com</a></p>
+                <p><strong>Telefon:</strong> <a href="tel:+905432673219" style="color: #f59e0b; text-decoration: none;">0543 267 32 19</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RimWorld Tanıtım Sitesi | Web Teknolojileri Dönem Ödevi</p>
+    </footer>
+
+</body>
+</html>
